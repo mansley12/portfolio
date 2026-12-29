@@ -9,32 +9,110 @@
 <style>
 :root{--base:#101c27;--deep:#0b141d;--panel:#182936;--line:#304554;--ink:#f1f6f8;--muted:#b2c3cc;--accent:#74e1d1;--gold:#e0b67d;--body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
 *,*:before,*:after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;color:var(--ink);background:var(--base);font:16px/1.65 var(--body)}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:5px}.wrap{width:min(1120px,calc(100% - 64px));margin:auto}.skip{position:absolute;left:-999px}.skip:focus{left:18px;top:18px;z-index:9;background:var(--ink);color:var(--deep);padding:12px}.nav{position:sticky;top:0;z-index:5;background:#101c27f5;border-bottom:1px solid var(--line)}.nav .wrap{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{text-decoration:none;font-weight:770;letter-spacing:.025em}.brand b{color:var(--accent);font-family:var(--mono);font-size:1.1rem;margin-right:8px}.links{display:flex;gap:26px;flex-wrap:wrap}.links a{font-size:.91rem;text-decoration:none;color:var(--muted)}.links a:hover{color:var(--accent)}.hero{padding:96px 0 76px;background:radial-gradient(ellipse at 85% 15%,#203e48 0,transparent 54%),var(--deep);border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.35fr .75fr;gap:54px;align-items:center}.eyebrow{font:700 .82rem/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}.hero h1{font-size:clamp(3rem,7vw,6rem);margin:0;line-height:1.04;letter-spacing:-.065em}.hero h2{color:#c7d8df;font-size:clamp(1.2rem,2vw,1.55rem);font-weight:500;margin:18px 0 14px;line-height:1.5}.hero p:not(.eyebrow){color:var(--muted);max-width:620px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;padding:.75rem 1.15rem;border:1px solid var(--line);border-radius:7px;text-decoration:none;font-weight:650;min-height:46px}.primary{background:var(--accent);color:#092322;border-color:var(--accent)}.button:hover{border-color:var(--accent);text-decoration:none}.profile{background:#142733;border:1px solid var(--line);border-radius:12px;padding:26px;position:relative;isolation:isolate;overflow:hidden}.profile::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(120deg,transparent 60%,#203a43 60%);opacity:.6}.monogram{border:1px solid #577078;display:grid;place-items:center;background:#0e202a;width:106px;height:106px;border-radius:24px;margin-bottom:28px;font:bold 2.6rem var(--mono);color:var(--accent);letter-spacing:-.08em}.profile dl{margin:0}.profile dl div{padding:12px 0;border-top:1px solid var(--line)}dt{font-size:.82rem;color:var(--muted);letter-spacing:.04em}dd{font-weight:620;margin:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:9px;overflow:hidden;margin-top:50px}.stat{background:#152631;padding:19px 22px}.stat strong{display:block;font-size:1.7rem;line-height:1.3;color:var(--accent)}.stat span{color:var(--muted);font-size:.9rem}main section{padding:76px 0;border-bottom:1px solid var(--line)}.section-heading{display:grid;grid-template-columns:minmax(0,1fr) 1fr;gap:30px;align-items:end;margin-bottom:30px}.section-heading h2{font-size:clamp(1.7rem,3vw,2.55rem);line-height:1.15;letter-spacing:-.035em;margin:0}.section-heading>p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:9px;display:flex;flex-direction:column}.card h3{margin:3px 0 10px;font-size:1.16rem;line-height:1.4}.card p{margin:0 0 18px;color:var(--muted)}.code-label{color:var(--gold);font:600 .82rem var(--mono);letter-spacing:.06em}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}.tag{font-size:.78rem;line-height:1.4;border:1px solid #4a626c;border-radius:4px;padding:4px 8px;color:#d6e8eb}.career{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,.85fr);gap:34px}.career-list{display:grid;gap:0;border-left:2px solid var(--line);margin-left:8px}.job{position:relative;padding:0 0 28px 24px}.job:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--accent);left:-6px;top:13px;box-shadow:0 0 0 5px var(--base)}.job h3{margin:0;font-size:1.2rem}.job .date{font-size:.82rem;color:var(--accent);font-family:var(--mono);margin-bottom:4px}.job p{margin:6px 0 0;color:var(--muted)}.sidebox{padding:24px;border:1px solid var(--line);background:#132430;border-radius:9px;margin-bottom:16px}.sidebox h3{margin-top:0;font-size:1rem}.sidebox ul{margin:0;padding-left:18px;color:var(--muted)}.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.skill{border-top:1px solid var(--line);padding:16px 0}.skill h3{margin:0 0 7px;font-size:1rem;color:var(--accent)}.skill p{margin:0;color:var(--muted)}.callout{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;justify-content:space-between;gap:25px;align-items:center}.callout h2{margin:0;font-size:1.6rem}.callout p{margin:6px 0;color:var(--muted)}footer{background:var(--deep);padding:25px 0;color:var(--muted);font-size:.86rem}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}@media(max-width:850px){.wrap{width:min(1120px,calc(100% - 40px))}.hero-grid,.career,.section-heading{grid-template-columns:1fr}.hero{padding:64px 0 45px}.cards{grid-template-columns:1fr 1fr}.profile{max-width:520px}.section-heading{gap:12px}.links{gap:12px}.nav .wrap{min-height:72px}.hero-grid{gap:30px}}@media(max-width:560px){.wrap{width:calc(100% - 32px)}.nav .wrap{align-items:flex-start;flex-direction:column;padding:12px 0;gap:8px}.links{display:flex;gap:15px}.links a{font-size:.81rem}.hero{padding:48px 0 36px}.hero h1{font-size:3.45rem}.cards,.skills,.stats{grid-template-columns:1fr}.stat{padding:14px 18px}.stats{margin-top:30px}.callout{align-items:flex-start;flex-direction:column}main section{padding:48px 0}.profile{padding:20px}.job{padding-left:19px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body,.hero,footer{background:white;color:black}.nav,.actions,.profile,footer,.callout .button,.skip{display:none}.hero,main section{padding:20px 0;border-color:#bbb}.wrap{width:100%}.hero h1{font-size:36px}.hero h2,.hero p:not(.eyebrow),.section-heading>p,.card p,.job p,.skill p,.sidebox ul,.stat span,.callout p{color:#333}.card,.sidebox,.stat,.callout{background:#fff;border-color:#bbb}.eyebrow,.stat strong,.skill h3,.code-label,.job .date{color:#153c3a}.tag{color:black;border-color:#bbb}.cards{grid-template-columns:1fr 1fr}.career{grid-template-columns:1.7fr 1fr}.section-heading{grid-template-columns:1fr}.card,.job,.sidebox,.skill{break-inside:avoid}}
+
+/* Motion and responsive refinements */
+:root{--motion:240ms cubic-bezier(.2,.7,.25,1)}
+.nav{background:rgba(16,28,39,.88);backdrop-filter:saturate(135%) blur(14px);-webkit-backdrop-filter:saturate(135%) blur(14px)}
+.brand,.links a,.button,.card,.sidebox,.job,.tag{transition:color var(--motion),background-color var(--motion),border-color var(--motion),transform var(--motion),box-shadow var(--motion)}
+.links a{position:relative;padding:7px 0;white-space:nowrap}
+.links a::after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform var(--motion)}
+.links a[aria-current="location"],.links a:hover{color:var(--accent)}
+.links a[aria-current="location"]::after,.links a:hover::after{transform:scaleX(1)}
+.hero{padding:clamp(4rem,8vw,7rem) 0 clamp(3rem,6vw,5rem)}
+.hero h1{font-size:clamp(3.15rem,7.5vw,5.8rem);letter-spacing:-.047em}
+.hero-grid{grid-template-columns:minmax(0,1.45fr) minmax(0,.72fr);gap:clamp(24px,5vw,65px)}
+.profile{padding:24px;box-shadow:0 16px 48px rgba(0,0,0,.14)}
+.portrait{display:block;width:100%;max-width:214px;height:auto;aspect-ratio:1;object-fit:cover;object-position:center;border:1px solid #526e77;border-radius:15px;margin:0 auto 20px;box-shadow:0 8px 24px #0b141d66}
+.section-heading{grid-template-columns:1fr;gap:8px;margin-bottom:28px}
+.section-heading .eyebrow{margin-bottom:7px}
+.section-heading>p{max-width:700px}
+main section{padding:clamp(3.25rem,6vw,5.75rem) 0}
+main section:nth-child(even){background:rgba(11,20,29,.20)}
+.card:hover, .sidebox:hover{border-color:#557681;box-shadow:0 8px 25px #07131d55;transform:translateY(-3px)}
+.button:hover{transform:translateY(-2px);box-shadow:0 6px 20px #061b215c}
+.primary:hover{background:#9dede0;color:#092322}
+.job:hover{transform:translateX(3px)}
+.reveal-wait{opacity:0;transform:translateY(18px)}
+.reveal-ready{opacity:1;transform:none;transition:opacity 520ms cubic-bezier(.2,.75,.2,1),transform 520ms cubic-bezier(.2,.75,.2,1)}
+@media (min-width:851px){.hero-grid{align-items:center}.profile dl div{padding:10px 0}}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.profile{max-width:none;display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr);align-items:center;gap:20px}.portrait{margin:0;width:100%}.profile dl div:first-child{border-top:0}.hero h1{font-size:clamp(3rem,8vw,5rem)}}
+@media(max-width:560px){html{scroll-padding-top:112px}.nav .wrap{gap:4px;padding:10px 0}.links{width:100%;gap:8px 14px}.links a{padding:3px 0 5px;font-size:.83rem}.profile{grid-template-columns:minmax(78px,112px) minmax(0,1fr);padding:16px;gap:15px}.profile dl div{padding:8px 0}.profile dt{font-size:.68rem}.profile dd{font-size:.86rem;line-height:1.38}.hero h1{font-size:clamp(2.8rem,11vw,4rem)}.hero h2{margin-top:14px}.stats{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}.stat{padding:11px 7px}.stat strong{font-size:clamp(.88rem,3.6vw,1.25rem)}.stat span{font-size:.7rem;line-height:1.25}.card{padding:20px}.callout .actions{gap:8px}.button{padding:.68rem .95rem}.section-heading h2{font-size:1.85rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal-wait,.reveal-ready{opacity:1;transform:none;transition:none}.brand,.links a,.links a::after,.button,.card,.sidebox,.job,.tag{transition:none;transform:none}}
+@media print{.reveal-wait,.reveal-ready{opacity:1;transform:none;transition:none}.card:hover,.sidebox:hover,.job:hover{transform:none;box-shadow:none}.hero,main section{background:white;padding:20px 0}.portrait{display:none}}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="brand" href="#top"><b>MA</b>Mark Ansley</a><nav class="links" aria-label="Main navigation"><a href="#expertise">Expertise</a><a href="#career">Career</a><a href="#skills">Skills</a><a href="#resume">Résumé</a></nav></div></header>
 <div class="hero" id="top"><div class="wrap">
-<div class="hero-grid"><div><p class="eyebrow">Engineering • Infrastructure • Leadership</p><h1>Mark<br>Ansley.</h1><h2>Principal Systems Engineer | Network Infrastructure &amp; Automation</h2><p>I bring more than two decades of technical experience to network architecture, infrastructure validation and systems integration, with a practical focus on reliability, scalability and collaboration.</p><div class="actions"><a class="button primary" href="#career">Explore experience</a><a class="button" href="#resume">View résumé</a></div></div>
-<aside class="profile" aria-label="Professional overview"><div class="monogram" aria-label="Mark Ansley initials">MA</div><dl><div><dt>Discipline</dt><dd>Systems &amp; network engineering</dd></div><div><dt>Current professional role</dt><dd>Principal Systems Engineer</dd></div><div><dt>Service</dt><dd>U.S. Coast Guard Reserve</dd></div><div><dt>Region</dt><dd>Greater Boston / Southern NH</dd></div></dl></aside></div>
+<div class="hero-grid"><div><p class="eyebrow">Professional portfolio</p><h1>Mark Ansley</h1><h2>Principal Systems Engineer | Network Infrastructure &amp; Automation</h2><p>I’m a systems and network engineer with more than 20 years of experience in infrastructure, validation, automation and technical operations. I enjoy solving technical problems, working across teams and finding practical ways to improve the systems we rely on.</p><div class="actions"><a class="button primary" href="#career">View experience</a><a class="button" href="#resume">View résumé</a></div></div>
+<aside class="profile" aria-label="Professional overview"><img class="portrait" src="profile.jpg" width="610" height="610" alt="Mark Ansley" fetchpriority="high"><dl><div><dt>Discipline</dt><dd>Systems &amp; network engineering</dd></div><div><dt>Current professional role</dt><dd>Principal Systems Engineer</dd></div><div><dt>Service</dt><dd>U.S. Coast Guard Reserve</dd></div><div><dt>Region</dt><dd>Greater Boston / Southern NH</dd></div></dl></aside></div>
 <div class="stats" aria-label="Career highlights"><div class="stat"><strong>20+ years</strong><span>Technical experience</span></div><div class="stat"><strong>32 racks</strong><span>Lab migration leadership</span></div><div class="stat"><strong>3.8 GPA</strong><span>B.S. IT, magna cum laude</span></div></div>
 </div></div>
-<main id="content"><section id="expertise"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">What I do</p><h2>Bringing engineering and operations together.</h2></div><p>Experience spanning network design, large-scale infrastructure, automation, cloud validation and technical team leadership.</p></div>
+<main id="content"><section id="expertise"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Expertise</p><h2>Areas of expertise</h2></div><p>Network design, infrastructure, software validation, automation and engineering leadership.</p></div>
 <div class="cards">
 <article class="card"><div class="code-label">NETWORK SYSTEMS</div><h3>Architecture &amp; integration</h3><p>Network infrastructure planning, technical evaluation and cross-team coordination across complex engineering environments.</p><div class="tags"><span class="tag">L2/L3</span><span class="tag">BGP</span><span class="tag">OSPF</span><span class="tag">SSR</span></div></article>
 <article class="card"><div class="code-label">INFRASTRUCTURE</div><h3>Lab architecture &amp; validation</h3><p>Led the relocation of 32 racks of test infrastructure and supported platform qualification, network testing and lab operations.</p><div class="tags"><span class="tag">Test automation</span><span class="tag">Compute</span><span class="tag">Lab operations</span></div></article>
-<article class="card"><div class="code-label">AUTOMATION</div><h3>Repeatable engineering workflows</h3><p>Build consistent validation and provisioning workflows using code, infrastructure-as-code tooling and cloud platforms.</p><div class="tags"><span class="tag">Python</span><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">CI/CD</span></div></article></div></div></section>
-<section id="career"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Career</p><h2>Experience across enterprise and public service.</h2></div><p>Hands-on technical work, infrastructure ownership and engineering leadership in a range of environments.</p></div>
+<article class="card"><div class="code-label">AUTOMATION</div><h3>Infrastructure automation</h3><p>Develop automated validation and provisioning workflows using infrastructure-as-code tools and cloud platforms.</p><div class="tags"><span class="tag">Python</span><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">CI/CD</span></div></article></div></div></section>
+<section id="career"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Career</p><h2>Professional experience</h2></div><p>Experience in the private sector and the U.S. Coast Guard Reserve.</p></div>
 <div class="career"><div class="career-list">
 <article class="job"><div class="date">2026 – PRESENT</div><h3>BAE Systems · Principal Systems Engineer</h3><p>Network engineering, systems integration, technical evaluation and collaboration across engineering teams.</p></article>
 <article class="job"><div class="date">2025 – 2026</div><h3>Hewlett Packard Enterprise · Test Labs Manager</h3><p>Network infrastructure and automation; lab environment ownership, multi-rack migration and validation workflows.</p></article>
 <article class="job"><div class="date">2020 – 2025</div><h3>Juniper Networks · Engineering &amp; Consulting</h3><p>Consulting systems engineering, software and solution validation, performance testing and cloud deployment validation.</p></article>
 <article class="job"><div class="date">2022 – PRESENT</div><h3>U.S. Coast Guard Reserve · Information Systems Technician</h3><p>IT operations, technical support, infrastructure readiness and mentoring.</p></article>
 <article class="job"><div class="date">EARLIER EXPERIENCE</div><h3>Oracle · Nexum · F5 Networks · RNK Communications</h3><p>Test automation, network security, technical support, quality assurance and network operations.</p></article>
-</div><aside><div class="sidebox"><h3>Education</h3><ul><li>University of Massachusetts Lowell — B.S. Information Technology, magna cum laude</li><li>UML — A.S. Information Technology</li><li>Graduate studies in cybersecurity</li></ul></div><div class="sidebox"><h3>Technical certifications</h3><ul><li>128T / SSR</li><li>Palo Alto Networks PCNSE and ACE</li><li>Gigamon</li><li>Symantec Blue Coat ProxySG</li></ul></div></aside></div>
+</div><aside><div class="sidebox"><h3>Education</h3><ul><li>University of Massachusetts Lowell — B.S. Information Technology, magna cum laude</li><li>UML — A.S. Information Technology</li><li>Graduate studies in cybersecurity</li></ul></div><div class="sidebox"><h3>Certifications &amp; training</h3><ul><li>128T / SSR</li><li>Palo Alto Networks PCNSE and ACE</li><li>Gigamon</li><li>Symantec Blue Coat ProxySG</li></ul></div></aside></div>
 </div></section>
-<section id="skills"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Technical toolkit</p><h2>From network edge to the compute platform.</h2></div><p>Technologies used across infrastructure, validation, automation and cloud engineering.</p></div><div class="skills">
+<section id="skills"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Skills</p><h2>Technical skills</h2></div><p>Network infrastructure, virtualization, software testing and automation.</p></div><div class="skills">
 <div class="skill"><h3>Network engineering</h3><p>Juniper EX/QFX/SSR/Mist, Cisco, Palo Alto, F5, BGP, OSPF, VLANs, STP.</p></div><div class="skill"><h3>Cloud &amp; virtualization</h3><p>AWS, Azure, Google Cloud, OpenStack, Kubernetes, Docker.</p></div><div class="skill"><h3>Automation &amp; testing</h3><p>Python, Robot Framework, Terraform, Ansible, Jenkins CI/CD.</p></div><div class="skill"><h3>Infrastructure &amp; platforms</h3><p>Lab architecture, network inventory management, enterprise platform validation and CI workflows.</p></div></div></div></section>
-<section id="resume"><div class="wrap"><div class="callout"><div><p class="eyebrow">Résumé</p><h2>Mark Ansley — professional experience</h2><p>Download the public-facing résumé or visit my GitHub profile.</p></div><div class="actions"><a class="button primary" href="resume.pdf" download>Download résumé (PDF)</a><a class="button" href="https://github.com/mansley12">GitHub</a></div></div></div></section></main>
+<section id="resume"><div class="wrap"><div class="callout"><div><p class="eyebrow">Résumé</p><h2>Download my résumé</h2><p>PDF résumé, GitHub and LinkedIn.</p></div><div class="actions"><a class="button primary" href="resume.pdf" download>Download résumé (PDF)</a><a class="button" href="https://github.com/mansley12">GitHub</a><a class="button" href="https://www.linkedin.com/in/mark-ansley-b88a8912">LinkedIn</a></div></div></div></section></main>
 <footer><div class="wrap"><span>© 2026 Mark Ansley</span><span>Systems engineering · Network infrastructure · Technical leadership</span></div></footer>
+<script>
+(() => {
+  const sections = [...document.querySelectorAll('main section[id]')];
+  const links = [...document.querySelectorAll('.links a[href^="#"]')];
+  const header = document.querySelector('.nav');
+  let queued = false;
+  function updateNav() {
+    queued = false;
+    const threshold = header.getBoundingClientRect().height + Math.min(160, window.innerHeight * .22);
+    let active = '';
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top <= threshold) active = section.id;
+    }
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 12) active = sections.at(-1).id;
+    for (const link of links) {
+      if (link.hash === '#' + active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  function onScroll() {
+    if (!queued) { queued = true; requestAnimationFrame(updateNav); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll, {passive:true});
+  updateNav();
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('reveal-ready');
+      entry.target.classList.remove('reveal-wait');
+      observer.unobserve(entry.target);
+    }
+  }, {threshold:.10,rootMargin:'0px 0px -18px 0px'});
+  for (const element of document.querySelectorAll('main .section-heading, main .card, main .job, main .sidebox, main .skill, main .callout')) {
+    if (element.getBoundingClientRect().top > window.innerHeight + 40) {
+      element.classList.add('reveal-wait');
+      observer.observe(element);
+    }
+  }
+  // In-page navigation is still usable without animations, including keyboard focus and deep links.
+  document.addEventListener('focusin', event => {
+    const reveal = event.target.closest('.reveal-wait');
+    if (reveal) {reveal.classList.add('reveal-ready');reveal.classList.remove('reveal-wait');observer.unobserve(reveal);}
+  });
+})();
+</script>
 </body></html>
