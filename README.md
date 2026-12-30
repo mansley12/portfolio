@@ -1,5 +1,9 @@
-# Mark Ansley — professional portfolio
+# Mark Ansley | Professional portfolio
 
-Draft for Mark's review, not publicly deployed. Original static HTML and CSS with downloadable public-facing resume. No backend, tracking scripts, or external dependencies. Host from repository root on GitHub Pages; use a CNAME/custom domain only after domain registration and GitHub's domain verification. Do not upload personal/military application documents or private defense program details. Replace initials with an approved headshot and confirm titles, dates, certifications and graduate enrollment before publication.
+[Visit Mark Ansley’s professional portfolio](https://markansley.true-blue.org/)
 
-Files: index.html, resume.pdf, .nojekyll. The HTML is mobile-responsive and printable.
+Principal Network Systems Engineer at BAE Systems, with experience in network architecture, engineering test environments, infrastructure automation, and software validation. The site includes selected engineering projects, career history, technical writing, recommendations, and a downloadable résumé.
+
+[LinkedIn](https://www.linkedin.com/in/mark-ansley-b88a8912) · [Résumé PDF](https://markansley.true-blue.org/resume.pdf)
+
+Static HTML, CSS, and JavaScript hosted on GitHub Pages.
